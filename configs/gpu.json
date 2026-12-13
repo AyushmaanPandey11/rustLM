@@ -1,0 +1,22 @@
+{
+  "model": {
+    "d_model": 256,
+    "n_layers": 6,
+    "n_heads": 8,
+    "n_kv_heads": 2,
+    "ffn_dim": 704,
+    "context_length": 256,
+    "dropout": 0.1
+  },
+  "training": {
+    "batch_size": 16,
+    "gradient_accumulation": 4,
+    "max_steps": 10000,
+    "learning_rate": 0.0003,
+    "warmup_steps": 500,
+    "eval_interval": 250,
+    "eval_steps": 20,
+    "checkpoint_interval": 1000,
+    "cpu_threads": 6
+  }
+}

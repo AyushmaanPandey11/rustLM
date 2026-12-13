@@ -1,0 +1,27 @@
+[
+  {
+    "source": "book",
+    "url": "https://github.com/rust-lang/book.git",
+    "commit": "c976903459e37407cfa6964530ea3469957b3549"
+  },
+  {
+    "source": "rust-by-example",
+    "url": "https://github.com/rust-lang/rust-by-example.git",
+    "commit": "dcc14f912bf8790792a2df082eddc82ab2539229"
+  },
+  {
+    "source": "reference",
+    "url": "https://github.com/rust-lang/reference.git",
+    "commit": "82057e9e228c5b128a77134c076bd800077feccf"
+  },
+  {
+    "source": "rustlings",
+    "url": "https://github.com/rust-lang/rustlings.git",
+    "commit": "e636ebeffee74f77b0bb1d6efa6e3f530447fa51"
+  },
+  {
+    "source": "nomicon",
+    "url": "https://github.com/rust-lang/nomicon.git",
+    "commit": "b0bb569883a3e65ab19d4f1adf1b8dbc1629d0a6"
+  }
+]
